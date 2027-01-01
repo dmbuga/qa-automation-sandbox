@@ -1,0 +1,25 @@
+{
+  "name": "qa-automation-sandbox",
+  "version": "1.0.0",
+  "description": "Sandbox project for QA automation",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Dmitry <tweak.webdeveloper@gmail.com>",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.31.0",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.31.0",
+  "type": "module",
+  "dependencies": {
+    "chalk": "^6.0.1"
+  }
+}

@@ -1,0 +1,26 @@
+# Node.js & npm
+node_modules/
+*.log
+.npm
+.pnpm-store/
+
+# Build
+dist/
+build/
+
+# Playwright (reports, artifacts, videos, screenshots, browser cache, auth state)
+/test-results/
+/blob-report/
+/playwright-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Environment variables
+.env
+.env*.local
+
+# OS & IDEs
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
